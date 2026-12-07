@@ -1,5 +1,5 @@
 REGISTRO DE INTEGRIDAD SHA-256 - SUGARANALYTICS
-Generado: 2026-12-07 11:05:50
+Generado: 2026-12-07 11:36:30
 -----------------------------------------------------------------
 app.py: 035588654237cfc578e53c2cacc5b90f992c8fb004b8fad33639b4e91b6dacf6
 app_segura.py: 599d1a3b3765e265797b0b8f2702ed7a838a6c757fda6fb45ea0f5149834b40c
