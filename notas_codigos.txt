@@ -1,0 +1,5 @@
+python consulta_api.py
+// consultar el api //
+http://localhost:8501
+python seguridad_huellas.py
+// para actulizar todo los codigo//

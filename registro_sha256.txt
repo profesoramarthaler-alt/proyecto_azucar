@@ -1,0 +1,14 @@
+REGISTRO DE INTEGRIDAD SHA-256 - SUGARANALYTICS
+Generado: 2026-12-07 11:05:50
+-----------------------------------------------------------------
+app.py: 035588654237cfc578e53c2cacc5b90f992c8fb004b8fad33639b4e91b6dacf6
+app_segura.py: 599d1a3b3765e265797b0b8f2702ed7a838a6c757fda6fb45ea0f5149834b40c
+consulta_api.py: ee575663ab4467c9de763ec6b8b0c1db7fffec13ab15f11f7d1e67e6de7781e5
+grafico_azucar.py: 07f8fa2dccff4b5d1514ea0e18d34f1b3f4c180f46f8c237a27933d939fa20a5
+evolucion_precio_azucar.png: d882b3730e98ae02623332803521e1679b1a367590f29337791c0bdf4c3316b0
+Importaciones_Azucar_Completo.xlsx: 528f6efd21fde376a07ec185a2337d06c9b755df7f099fab68e8c2e981f1c96c
+notas_codigos.txt: 6f76d30b1334676135827a0f345c43e9972eb699e5f6df618c644f81761cde55
+iniciar_app.bat: 641994ded926621c2f7ec313980d423052d24c9b8953171bf2683b3c7bc9e25a
+README.md: 7f7d0b8d3d81b83d70f69f702dbbb838d87a465fed0542526deedf48e4b76215
+PORTFOLIO.md: 10a9679c88c52f991fe6d6cc509a62be4049ceb70b64220aa870d7babd90bed0
+Portfolio Técnico y de Negocio — SugarAnalytics.pdf: 05d7ed0a9332eb88ce80e297a85a3226c7a8c9b0969efab3af4e6800c38cd7e6
